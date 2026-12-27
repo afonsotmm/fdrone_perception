@@ -1,0 +1,15 @@
+/front_camera/ipm_node:
+  ros__parameters:
+
+    # Ground projection limits (m)
+    x_min: 0.6
+    x_max: 4.5
+    y_min: -2.0
+    y_max: 2.0
+
+    # BEV spatial resolution (m/px)
+    meters_per_pixel: 0.01
+
+    # Temporary camera pose
+    camera_height: 2.0
+    camera_pitch_deg: 45.0
